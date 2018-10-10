@@ -1,4 +1,4 @@
-**SWITCH: From _Bash_ To _Zsh_ shell**
+**SWITCH: From _Bash_ to _Zsh_ shell**
 
 `zsh --version` ZSH comes prebuilt in Mac. Check the version, in case we want to update. Mine is 5.3 which is good.
 

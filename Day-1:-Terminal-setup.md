@@ -46,4 +46,4 @@ Open `Preferences > Profile > Import`
 
 Navigate to the extrated folder `Argonaut-theme-master > os-x-terminal > Argonaut.terminal`
 
-And after we restart our terminal our terminal should be setup they way we want!
+And after we restart our terminal it should be setup the way we want!

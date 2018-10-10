@@ -49,3 +49,5 @@ Navigate to the extrated folder `Argonaut-theme-master > os-x-terminal > Argonau
 Change the font to `Inconsolata-dz for Powerline 11 pt`.
 
 And after we restart our terminal it should be set up the way we want!
+
+![Zsh Terminal](https://github.com/proviveknayan/my-mac-life/blob/master/images/zsh-terminal.png)

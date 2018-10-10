@@ -1,1 +1,1 @@
-My journey on developing on MacOS.
+My journey of developing on MacOS.

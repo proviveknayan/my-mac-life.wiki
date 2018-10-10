@@ -1,1 +1,1 @@
-Welcome to the my-terminal-setup wiki!
+My journey on developing on MacOS.

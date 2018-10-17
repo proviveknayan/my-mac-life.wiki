@@ -46,8 +46,10 @@ Open `Preferences > Profile > Import`
 
 Navigate to the extrated folder `Argonaut-theme-master > os-x-terminal > Argonaut.terminal` and choose to make it default.
 
-Change the font to `Inconsolata-dz for Powerline 11 pt`.
+Change the font to `Inconsolata-dz for Powerline`.
 
 And after we restart our terminal it should be set up the way we want!
 
 ![Zsh Terminal](https://github.com/proviveknayan/my-mac-life/blob/master/images/zsh-terminal.png)
+
+In Visual Studio Code `Settings > Features > Terminal Integrated: Font Family` put `Inconsolata-dz for Powerline` to have similar experience in VSC's integrated terminal.

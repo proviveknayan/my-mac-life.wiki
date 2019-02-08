@@ -10,7 +10,7 @@
 
 **INSTALL: _Oh My Zsh_**
 
-`sh -c "$(curl -fsSL https://raw.github.com/robbyrussell/oh-my-zsh/master/tools/install.sh)"` This will make us 10x faster and productive while working on our terminal, and also jazz it up!. More to read at [https://github.com/robbyrussell/oh-my-zsh](https://github.com/robbyrussell/oh-my-zsh). At this point, we can restart the terminal.
+`sh -c "$(curl -fsSL https://raw.github.com/robbyrussell/oh-my-zsh/master/tools/install.sh)"` This will make us 10x faster and productive while working on our terminal, and also jazz it up! More to read at [https://github.com/robbyrussell/oh-my-zsh](https://github.com/robbyrussell/oh-my-zsh). At this point, we can restart the terminal.
 
 **INSTALL: _Syntax Highlighting_ and _Auto Suggestions_ plugins**
 
@@ -22,17 +22,17 @@
 
 `source ~/.zshrc` Re-read Zsh configuration.
 
-source ~/.zshrc (re-read)
-
 **INSTALL: _Powerline Fonts_**
 
-`$ git clone https://github.com/powerline/fonts.git` Get Powerline fonts.
+`git clone https://github.com/powerline/fonts.git` Get Powerline fonts.
 
-`$ cd fonts $ ./install.sh` Install them.
+`cd fonts` Change to fonts folder.
+
+`./install.sh` Install them.
 
 **SWITCH: From _robbyrussell_ to _agnoster_**
 
-`$ open ~/.zshrc`
+`open ~/.zshrc`
 
 `ZSH_THEME="agnoster"` Once open, change the theme to 'agnoster' and `CMD+S` to save.
 

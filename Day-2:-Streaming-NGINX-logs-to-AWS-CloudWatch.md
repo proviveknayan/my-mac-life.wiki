@@ -8,10 +8,10 @@
 
 `sudo python ./awslogs-agent-setup.py --region us-east-1` Run the agent setup command. Change the region to match the region of EC2 instance. We will be prompted to set paratmeters to set up the `awslogs.conf` file.
 
-![awslogs.conf setup prompt](https://github.com/proviveknayan/my-mac-life/blob/master/images/awslogs-conf-prompt.png)
+![awslogs.conf setup prompt](https://github.com/proviveknayan/my-mac-life/blob/master/images/conf-prompt.png)
 
 `sudo nano /var/awslogs/etc/awslogs.conf` Open the agent configuration file. At the end of the file in addition to `syslog`, we will add nginx accees and error logs.
 
-![awslogs.conf](https://github.com/proviveknayan/my-mac-life/blob/master/images/awslogs-conf.png)
+![awslogs.conf](https://github.com/proviveknayan/my-mac-life/blob/master/images/conf.png)
 
 `sudo service awslogs start` or `sudo service awslogs restart` Start or restart the agent.

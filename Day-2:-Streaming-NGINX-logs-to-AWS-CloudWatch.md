@@ -10,8 +10,8 @@
 
 ![awslogs.conf setup prompt](https://github.com/proviveknayan/my-mac-life/blob/master/images/conf-prompt.png)
 
-`sudo nano /var/awslogs/etc/awslogs.conf` Open the agent configuration file. At the end of the file in addition to `syslog`, we will add nginx accees and error logs.
+`sudo nano /var/awslogs/etc/awslogs.conf` Open the agent configuration file. At the end of the file, in addition to `syslog`, we will add NGINX accees and error logs.
 
 ![awslogs.conf](https://github.com/proviveknayan/my-mac-life/blob/master/images/conf.png)
 
-`sudo service awslogs start` or `sudo service awslogs restart` Start or restart the agent.
+`sudo service awslogs start` or `sudo service awslogs restart` Start or restart the agent. We should now have these log groups in CloudWatch. We can create metric filter on these log groups and notifications.

@@ -1,3 +1,15 @@
+**Create AWS IAM role for EC2 Instance**
+
+Create an IAM `policy` for 'CloudWatch Logs' `service` and add listed permissions for all resources. We will name the policy as CWLogsPolicy.
+
+![CloudWatch Logs Policy](https://github.com/proviveknayan/my-mac-life/blob/master/images/CWLogsPolicy.png)
+
+Create IAM `role` for EC2 and attach CWLogsPolicy policy to it. We will name the role as CWLogsRole.
+
+Select the EC instance. `Actions > Instance Settings > Attach/Replace IAM Role`. Attach the CWLogsRole `role` to the EC2 instance. 
+
+CloudWatch now has all the permissions to access EC2 logs. Creating the IAM Role is a one time process and can be attached to any instance to send the logs to CloudWatch.
+
 **Set up Logs Agent on Ubuntu EC2 Instance**
 
 `sudo apt-get update -y` Update the system.
@@ -14,4 +26,6 @@
 
 ![awslogs.conf](https://github.com/proviveknayan/my-mac-life/blob/master/images/conf.png)
 
-`sudo service awslogs start` or `sudo service awslogs restart` Start or restart the agent. We should now have these log groups in CloudWatch. We can create metric filter on these log groups and notifications.
+`sudo service awslogs start` or `sudo service awslogs restart` Start or restart the agent. We should now have these log groups in CloudWatch.
+
+Going further, we can create metric filter on these log groups and alarms based on these filters.
